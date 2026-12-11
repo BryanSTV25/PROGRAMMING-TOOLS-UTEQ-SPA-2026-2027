@@ -23,7 +23,8 @@ portafolio_profesional_ivanVillamarin/
 │   └── main.js
 ├── assets/
 │   ├── cube-art.svg
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── og-card.svg
 ├── netlify.toml
 └── README.md
 ```
@@ -40,14 +41,23 @@ La página en inglés está en `en/index.html`.
 
 ## Despliegue en Netlify
 
-1. En [Netlify](https://app.netlify.com/), selecciona **Add new site** > **Import from Git** y elige este repositorio.
-2. Configura **Base directory** como `portafolio_profesional_ivanVillamarin`.
-3. Configura **Publish directory** como `portafolio_profesional_ivanVillamarin` y deja vacío el comando de build.
-4. El archivo `netlify.toml` de esta carpeta usa `publish = "."`, relativo al directorio base. Si la interfaz de Netlify resuelve la carpeta base antes de aplicar esta configuración, conserva la publicación desde el directorio raíz de esta carpeta.
+### Despliegue continuo desde Git
+
+1. En [Netlify](https://app.netlify.com/), selecciona **Add new site** > **Import from Git** y elige el repositorio.
+2. Para importar un repositorio de GitHub, Netlify necesita autorización de administrador para acceder/configurar el repositorio. Si no eres propietario o administrador, crea un fork bajo una cuenta u organización que controles y despliega ese fork.
+3. Configura **Base directory** como `portafolio_profesional_ivanVillamarin`.
+4. Deja **Build command** vacío y establece **Publish directory** en `.`. La ruta es relativa al directorio base.
+5. [netlify.toml](./netlify.toml) está en el directorio base del sitio y declara `command = ""` y `publish = "."`; no requiere paso de compilación.
+
+### Despliegue manual (drag and drop)
+
+En Netlify, abre **Deploys** del sitio y usa el área **Deploy manually** para arrastrar y soltar el contenido publicado de `portafolio_profesional_ivanVillamarin` (por ejemplo, `index.html`, `en/`, `css/`, `js/` y `assets/`). No arrastres el repositorio completo ni una carpeta contenedora adicional: `index.html` debe quedar en la raíz del deploy. Esta opción no conecta Git ni ejecuta el build de `netlify.toml`; para publicar actualizaciones, vuelve a cargar el contenido. Configura las cabeceras de seguridad también en los ajustes del sitio de Netlify o mediante un archivo `_headers` en el contenido que subas.
 
 ## 🔗 Vista en vivo / Live site
 
-URL pendiente de definir: **`<PENDIENTE: https://NOMBRE-DEL-SITIO.netlify.app>`**
+URL pendiente de definir: **https://NOMBRE-DEL-SITIO.netlify.app**
+
+Cuando se defina el nombre del sitio, realiza una única sustitución global de `https://NOMBRE-DEL-SITIO.netlify.app` por la URL real en las páginas HTML y este README. Los bloques de metadatos están marcados `TODO-URL`.
 
 - Español: [index.html](./index.html)
 - English: [en/index.html](./en/index.html)
@@ -72,11 +82,23 @@ Open `index.html` in a browser or run `npx serve .` from this folder. The Englis
 
 ### Deploy to Netlify
 
-In [Netlify](https://app.netlify.com/), choose **Add new site** > **Import from Git**, select this repository, and set both **Base directory** and **Publish directory** to `portafolio_profesional_ivanVillamarin`. Leave the build command empty. The `netlify.toml` file in this folder sets `publish = "."` relative to the base directory; if Netlify resolves the base before applying this setting, publish from this folder's root.
+#### Continuous deployment from Git
+
+1. In [Netlify](https://app.netlify.com/), choose **Add new site** > **Import from Git** and select the repository.
+2. Importing a GitHub repository requires administrator authorization to access/configure it. If you do not own or administer the repository, create a fork under an account or organization you control and deploy that fork.
+3. Set **Base directory** to `portafolio_profesional_ivanVillamarin`.
+4. Leave **Build command** empty and set **Publish directory** to `.` (relative to the base directory).
+5. [netlify.toml](./netlify.toml) is inside the site's base directory and declares `command = ""` and `publish = "."`; no build step is needed.
+
+#### Manual deployment (drag and drop)
+
+In the site's **Deploys** page, use **Deploy manually** to drag and drop the published contents of `portafolio_profesional_ivanVillamarin` (for example, `index.html`, `en/`, `css/`, `js/`, and `assets/`). Do not upload the entire repository or an extra parent directory; `index.html` must be at the deployment root. This does not connect Git or run the `netlify.toml` build; upload the content again for future updates. Configure security headers in the Netlify site settings as well, or provide a `_headers` file in the uploaded content.
 
 ### 🔗 Live site
 
-URL pending: **`<PENDIENTE: https://NOMBRE-DEL-SITIO.netlify.app>`**
+URL pending: **https://NOMBRE-DEL-SITIO.netlify.app**
+
+Once the site name is known, perform one global replacement of `https://NOMBRE-DEL-SITIO.netlify.app` with the real URL in both HTML pages and this README. The metadata blocks are marked `TODO-URL`.
 
 - Spanish: [index.html](./index.html)
 - English: [en/index.html](./en/index.html)

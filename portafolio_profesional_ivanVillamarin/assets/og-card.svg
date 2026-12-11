@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" rx="28" fill="#fff"/>
+  <path d="M0 0h1200v18H0z" fill="#dbeafe"/>
+  <g stroke="#343a40" stroke-width="2">
+    <g transform="translate(740 108)">
+      <rect x="0" y="0" width="94" height="94" rx="8" fill="#ef4444"/>
+      <rect x="103" y="0" width="94" height="94" rx="8" fill="#f97316"/>
+      <rect x="206" y="0" width="94" height="94" rx="8" fill="#facc15"/>
+      <rect x="309" y="0" width="94" height="94" rx="8" fill="#22c55e"/>
+      <rect x="412" y="0" width="94" height="94" rx="8" fill="#3b82f6"/>
+      <rect x="515" y="0" width="94" height="94" rx="8" fill="#f8fafc"/>
+      <rect x="0" y="103" width="94" height="94" rx="8" fill="#22c55e"/>
+      <rect x="103" y="103" width="94" height="94" rx="8" fill="#f8fafc"/>
+      <rect x="206" y="103" width="94" height="94" rx="8" fill="#3b82f6"/>
+      <rect x="309" y="103" width="94" height="94" rx="8" fill="#ef4444"/>
+      <rect x="412" y="103" width="94" height="94" rx="8" fill="#f97316"/>
+      <rect x="515" y="103" width="94" height="94" rx="8" fill="#facc15"/>
+      <rect x="0" y="206" width="94" height="94" rx="8" fill="#3b82f6"/>
+      <rect x="103" y="206" width="94" height="94" rx="8" fill="#ef4444"/>
+      <rect x="206" y="206" width="94" height="94" rx="8" fill="#22c55e"/>
+      <rect x="309" y="206" width="94" height="94" rx="8" fill="#facc15"/>
+      <rect x="412" y="206" width="94" height="94" rx="8" fill="#f8fafc"/>
+      <rect x="515" y="206" width="94" height="94" rx="8" fill="#3b82f6"/>
+    </g>
+  </g>
+  <g fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <circle cx="112" cy="205" r="44" fill="#1f2328"/>
+    <text x="112" y="219" fill="#fff" font-size="36" font-weight="750" text-anchor="middle">IV</text>
+    <text x="112" y="326" font-size="51" font-weight="750">Iván Andrés Villamarín</text>
+    <text x="114" y="383" fill="#57606a" font-size="26">Software Engineering · UTEQ</text>
+    <text x="114" y="429" fill="#57606a" font-size="21">Quevedo, Los Ríos, Ecuador</text>
+  </g>
+  <path d="M114 475h550" stroke="#d1d9e0" stroke-width="2"/>
+  <g fill="#57606a">
+    <circle cx="122" cy="523" r="6" fill="#ef4444"/>
+    <circle cx="149" cy="523" r="6" fill="#f97316"/>
+    <circle cx="176" cy="523" r="6" fill="#facc15"/>
+    <circle cx="203" cy="523" r="6" fill="#22c55e"/>
+    <circle cx="230" cy="523" r="6" fill="#3b82f6"/>
+  </g>
+</svg>

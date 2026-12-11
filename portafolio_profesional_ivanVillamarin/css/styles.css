@@ -1051,7 +1051,8 @@ abbr {
   }
 
   a[href^="http"]::after,
-  a[href^="mailto:"]::after {
+  a[href^="mailto:"]::after,
+  a[href^="tel:"]::after {
     content: " (" attr(href) ")";
     font-size: 0.85em;
     overflow-wrap: anywhere;

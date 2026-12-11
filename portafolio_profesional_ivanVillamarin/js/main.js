@@ -69,6 +69,19 @@
     }
   });
 
+  document.querySelectorAll("[data-phone-link]").forEach((link) => {
+    const number = link.dataset.number;
+    const dialNumber = link.dataset.dial;
+    const action = root.lang === "en" ? "Call or write via WhatsApp" : "Llamar o escribir por WhatsApp";
+    const accessibleLabel = `${action}: ${number}`;
+    link.href = `tel:${dialNumber}`;
+    link.setAttribute("aria-label", accessibleLabel);
+    const text = link.querySelector("[data-phone-text]");
+    if (text) {
+      text.textContent = accessibleLabel;
+    }
+  });
+
   if (printButton) {
     printButton.hidden = false;
     printButton.addEventListener("click", () => window.print());
