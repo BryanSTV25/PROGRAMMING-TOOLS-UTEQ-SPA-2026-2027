@@ -689,6 +689,8 @@ abbr {
 }
 
 .repo-card h3 a {
+  display: inline-block;
+  min-height: 1.5rem;
   color: var(--link);
 }
 
@@ -806,6 +808,12 @@ abbr {
 
 .footer-inner p {
   margin: 0;
+}
+
+.footer-inner a {
+  display: inline-flex;
+  min-height: 1.5rem;
+  align-items: center;
 }
 
 @media (max-width: 58rem) {
