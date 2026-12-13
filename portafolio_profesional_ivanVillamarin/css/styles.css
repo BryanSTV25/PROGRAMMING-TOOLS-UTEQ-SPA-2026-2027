@@ -139,6 +139,18 @@ svg {
   transform: translateY(0);
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .site-header {
   border-bottom: 0.0625rem solid var(--border-soft);
   background: var(--surface);
@@ -686,6 +698,24 @@ abbr {
   margin: 0;
   font-size: 0.9375rem;
   overflow-wrap: anywhere;
+}
+
+.repo-owner,
+.repo-contribution {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.repo-link {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 0.65rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.repo-unavailable {
+  font-weight: 700;
 }
 
 .repo-card h3 a {
