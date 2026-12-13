@@ -1,0 +1,215 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" width="1200" height="675">
+    <defs>
+      <!-- Degradado del fondo oscuro -->
+      <radialGradient id="cs-bgGlow" cx="45%" cy="55%" r="65%">
+        <stop offset="0%" stop-color="#1c1922" />
+        <stop offset="50%" stop-color="#0b0a0e" />
+        <stop offset="100%" stop-color="#030304" />
+      </radialGradient>
+
+      <!-- Degradado y textura de la luna/esfera -->
+      <radialGradient id="cs-moonGrad" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#6e717a" />
+        <stop offset="40%" stop-color="#363840" />
+        <stop offset="75%" stop-color="#191a1f" />
+        <stop offset="100%" stop-color="#e2e6f0" />
+      </radialGradient>
+
+      <!-- Brillo inferior de la luna -->
+      <radialGradient id="cs-moonBottomGlow" cx="45%" cy="85%" r="55%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+        <stop offset="35%" stop-color="#b8c0d4" stop-opacity="0.4" />
+        <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+      </radialGradient>
+
+      <!-- Material del Dummy (Maniquí articulado) -->
+      <linearGradient id="cs-dummyMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6b6e78" />
+        <stop offset="50%" stop-color="#3a3c42" />
+        <stop offset="100%" stop-color="#1d1e22" />
+      </linearGradient>
+
+      <linearGradient id="cs-dummyJoint" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#9a9ea8" />
+        <stop offset="100%" stop-color="#27282d" />
+      </linearGradient>
+
+      <!-- Resplandor para los hilos/órbitas -->
+      <filter id="cs-glow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="3.5" result="blur" />
+        <feMerge>
+          <feMergeNode in="blur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <filter id="cs-softGlow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="8" result="blur" />
+        <feMerge>
+          <feMergeNode in="blur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <!-- Máscara para cráteres dentro de la luna -->
+      <clipPath id="cs-moonClip">
+        <circle cx="515" cy="435" r="115" />
+      </clipPath>
+    </defs>
+
+    <!-- 1. FONDO Y ESTRELLAS -->
+    <rect width="1200" height="675" fill="url(#cs-bgGlow)" />
+
+    <!-- Partículas de estrellas en la esquina inferior derecha -->
+    <g fill="#ffffff" opacity="0.65">
+      <circle cx="960" cy="600" r="1.2" />
+      <circle cx="1020" cy="580" r="1.8" />
+      <circle cx="1080" cy="620" r="1" />
+      <circle cx="1130" cy="550" r="1.5" />
+      <circle cx="890" cy="640" r="1.3" />
+      <circle cx="1160" cy="645" r="2" />
+      <circle cx="990" cy="650" r="0.9" />
+      <circle cx="1050" cy="530" r="1.1" />
+      <circle cx="1110" cy="660" r="1.4" />
+      <circle cx="140" cy="540" r="1.2" />
+      <circle cx="90" cy="610" r="1.6" />
+      <circle cx="210" cy="640" r="1" />
+    </g>
+
+    <!-- 2. LÍNEAS Y ÓRBITAS TRASERAS -->
+    <g stroke="#ffffff" fill="none" opacity="0.35">
+      <line x1="-50" y1="20" x2="1150" y2="520" stroke-width="1" />
+      <line x1="-50" y1="50" x2="1100" y2="560" stroke-width="0.6" />
+      <line x1="-50" y1="210" x2="980" y2="690" stroke-width="1.2" />
+      <line x1="-50" y1="240" x2="900" y2="700" stroke-width="0.7" />
+      <ellipse cx="620" cy="410" rx="460" ry="125" transform="rotate(24 620 410)" stroke-width="1.2" />
+    </g>
+
+    <!-- 3. DUMMY (MANIQUÍ ARTICULADO) -->
+    <g id="cs-dummy-character">
+      <!-- Sombra ambiental detrás del dummy -->
+      <ellipse cx="750" cy="310" rx="220" ry="260" transform="rotate(-15 750 310)" fill="#000000" opacity="0.6" filter="url(#cs-softGlow)" />
+
+      <!-- Torso del Dummy (inclinado hacia la izquierda mirando la esfera) -->
+      <g transform="translate(760, 390) rotate(-18)">
+        <!-- Pecho / Caja torácica -->
+        <path d="M -85,-120 C -95,-40 -70,40 -45,90 L 55,90 C 80,40 95,-40 80,-120 C 40,-140 -40,-140 -85,-120 Z" fill="url(#cs-dummyMetal)" stroke="#555863" stroke-width="1.5" />
+        <!-- Línea central mecánica del pecho -->
+        <line x1="-10" y1="-130" x2="-5" y2="85" stroke="#18191c" stroke-width="2" />
+        <!-- Articulación de la cintura -->
+        <ellipse cx="5" cy="95" rx="48" ry="18" fill="url(#cs-dummyJoint)" stroke="#18191c" stroke-width="2" />
+        <!-- Pelvis -->
+        <path d="M -45,105 L 55,105 L 70,190 L -60,190 Z" fill="url(#cs-dummyMetal)" stroke="#464952" stroke-width="1.5" />
+      </g>
+
+      <!-- Cuello articulado -->
+      <g transform="translate(745, 250) rotate(-25)">
+        <rect x="-18" y="-35" width="36" height="45" rx="10" fill="url(#cs-dummyJoint)" stroke="#222" stroke-width="2" />
+        <line x1="-18" y1="-12" x2="18" y2="-12" stroke="#18191c" stroke-width="2" />
+      </g>
+
+      <!-- Cabeza del Dummy (inclinada mirando hacia abajo a la luna) -->
+      <g transform="translate(730, 165) rotate(28)">
+        <!-- Cráneo base -->
+        <path d="M -65,-85 C -75,-15 -55,65 0,88 C 55,65 75,-15 65,-85 C 45,-125 -45,-125 -65,-85 Z" fill="url(#cs-dummyMetal)" stroke="#757985" stroke-width="1.8" />
+
+        <!-- Placa facial / Visor de maniquí -->
+        <path d="M -52,-35 C -55,15 -35,58 0,74 C 35,58 55,15 52,-35 C 25,-45 -25,-45 -52,-35 Z" fill="#2c2e33" stroke="#5c606b" stroke-width="1.2" />
+
+        <!-- Líneas de ensamblaje del rostro (cruz de referencia de dummy) -->
+        <path d="M 0,-115 L 0,85" stroke="#141518" stroke-width="2" opacity="0.8" />
+        <path d="M -64,-15 Q 0,-5 64,-15" fill="none" stroke="#141518" stroke-width="2" opacity="0.8" />
+
+        <!-- Articulación circular lateral (oreja mecánica) -->
+        <circle cx="58" cy="-15" r="16" fill="url(#cs-dummyJoint)" stroke="#18191c" stroke-width="2" />
+        <circle cx="58" cy="-15" r="6" fill="#18191c" />
+      </g>
+
+      <!-- Brazo izquierdo trasero (sosteniendo/acompañando desde abajo) -->
+      <g transform="translate(860, 340) rotate(25)">
+        <circle cx="0" cy="0" r="26" fill="url(#cs-dummyJoint)" stroke="#18191c" stroke-width="2" />
+        <rect x="-18" y="10" width="36" height="120" rx="16" fill="url(#cs-dummyMetal)" />
+      </g>
+
+      <!-- Brazo derecho principal (extendido hacia adelante sosteniendo la luna) -->
+      <!-- Hombro -->
+      <circle cx="660" cy="300" r="28" fill="url(#cs-dummyJoint)" stroke="#1c1d21" stroke-width="2" />
+      <!-- Antebrazo superior (húmero) -->
+      <path d="M 645,295 L 495,215 L 478,248 L 635,325 Z" fill="url(#cs-dummyMetal)" stroke="#626570" stroke-width="1.5" />
+      <!-- Codo articulado -->
+      <circle cx="485" cy="230" r="22" fill="url(#cs-dummyJoint)" stroke="#18191c" stroke-width="2" />
+      <!-- Antebrazo inferior (radio/cúbito) -->
+      <path d="M 472,220 L 345,355 L 372,380 L 498,242 Z" fill="url(#cs-dummyMetal)" stroke="#626570" stroke-width="1.5" />
+
+      <!-- Mano y dedos mecánicos posados sobre la parte superior de la luna -->
+      <g transform="translate(495, 235)">
+        <!-- Muñeca -->
+        <circle cx="0" cy="0" r="14" fill="url(#cs-dummyJoint)" stroke="#18191c" stroke-width="1.5" />
+        <!-- Palma -->
+        <path d="M -5,-10 L 45,-5 L 55,22 L 5,20 Z" fill="url(#cs-dummyMetal)" stroke="#707480" stroke-width="1.2" />
+        <!-- Dedos articulados tocando el borde de la esfera -->
+        <!-- Pulgar -->
+        <path d="M 5,15 L -12,48 L -5,65" fill="none" stroke="#858996" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Índice -->
+        <path d="M 38,12 L 32,55 L 25,85" fill="none" stroke="#969aa8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Medio -->
+        <path d="M 48,8 L 56,52 L 52,82" fill="none" stroke="#858996" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Anular y Meñique -->
+        <path d="M 54,4 L 74,38 L 76,62" fill="none" stroke="#6c707a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 56,-2 L 85,22 L 92,40" fill="none" stroke="#585b63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+
+    <!-- 4. ESFERA LUNAR CENTRAL -->
+    <g id="cs-lunar-sphere">
+      <!-- Aura externa sutil -->
+      <circle cx="515" cy="435" r="118" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.4" filter="url(#cs-glow)" />
+
+      <!-- Cuerpo principal de la luna -->
+      <circle cx="515" cy="435" r="115" fill="url(#cs-moonGrad)" />
+
+      <!-- Cráteres y manchas lunares dentro del recorte -->
+      <g clip-path="url(#cs-moonClip)" opacity="0.45">
+        <ellipse cx="470" cy="390" rx="35" ry="22" transform="rotate(-20 470 390)" fill="#18191e" />
+        <ellipse cx="550" cy="410" rx="45" ry="30" transform="rotate(15 550 410)" fill="#121317" />
+        <circle cx="510" cy="470" r="28" fill="#23252c" />
+        <circle cx="455" cy="455" r="18" fill="#15161a" />
+        <circle cx="575" cy="475" r="22" fill="#1b1c22" />
+        <!-- Textura brillante inferior -->
+        <circle cx="515" cy="435" r="115" fill="url(#cs-moonBottomGlow)" />
+      </g>
+
+      <!-- Destellos de luz en el borde inferior de la luna -->
+      <g fill="#ffffff" filter="url(#cs-glow)">
+        <circle cx="485" cy="532" r="3" />
+        <circle cx="562" cy="518" r="2.5" />
+        <circle cx="520" cy="542" r="2" />
+      </g>
+    </g>
+
+    <!-- 5. HILOS CÓSMICOS Y ÓRBITAS FRONTALES BRILLANTES -->
+    <g fill="none" stroke="#ffffff" filter="url(#cs-glow)">
+      <!-- Órbitas elípticas que envuelven la esfera y al dummy -->
+      <ellipse cx="535" cy="425" rx="390" ry="95" transform="rotate(25 535 425)" stroke-width="2.2" opacity="0.9" />
+      <ellipse cx="545" cy="430" rx="330" ry="72" transform="rotate(23 545 430)" stroke-width="1.3" opacity="0.75" />
+      <ellipse cx="525" cy="420" rx="440" ry="115" transform="rotate(26 525 420)" stroke-width="0.9" opacity="0.6" />
+
+      <!-- Haces de luz diagonales cruzando toda la escena -->
+      <line x1="-20" y1="35" x2="1120" y2="585" stroke-width="2.5" opacity="0.85" />
+      <line x1="-20" y1="65" x2="1050" y2="620" stroke-width="1" opacity="0.5" />
+
+      <line x1="-20" y1="335" x2="780" y2="700" stroke-width="2.8" opacity="0.9" />
+      <line x1="-20" y1="355" x2="710" y2="700" stroke-width="1.2" opacity="0.6" />
+      <line x1="-20" y1="380" x2="640" y2="700" stroke-width="0.8" opacity="0.4" />
+    </g>
+
+    <!-- Destellos tipo estrella de 4 puntas en las intersecciones -->
+    <g fill="#ffffff" filter="url(#cs-glow)">
+      <!-- Destello superior izquierdo -->
+      <path d="M 335,20 L 337,32 L 349,34 L 337,36 L 335,48 L 333,36 L 321,34 L 333,32 Z" />
+      <!-- Destello sobre la esfera -->
+      <path d="M 485,522 L 487,532 L 497,534 L 487,536 L 485,546 L 483,536 L 473,534 L 483,532 Z" />
+      <!-- Destello inferior derecho -->
+      <path d="M 795,585 L 797,593 L 805,595 L 797,597 L 795,605 L 793,597 L 785,595 L 793,593 Z" />
+    </g>
+  </svg>

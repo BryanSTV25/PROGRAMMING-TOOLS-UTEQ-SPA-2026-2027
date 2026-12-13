@@ -23,6 +23,7 @@ portafolio_profesional_ivanVillamarin/
 │   └── main.js
 ├── assets/
 │   ├── cube-art.svg
+│   ├── cosmic-scene.svg
 │   ├── favicon.svg
 │   └── og-card.svg
 ├── netlify.toml

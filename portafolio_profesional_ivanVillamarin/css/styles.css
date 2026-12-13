@@ -482,6 +482,23 @@ abbr {
   padding: 1.125rem;
 }
 
+.scene-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1rem 0 0;
+  overflow: hidden;
+  border: 0.0625rem solid #1a1a22;
+  border-radius: 0.5rem;
+  background: #050507;
+}
+
+.scene-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
 .summary-panel > p:first-child,
 .timeline-card > p,
 .repo-card > p,
@@ -973,6 +990,12 @@ abbr {
   }
 }
 
+@media (forced-colors: active) {
+  .scene-card {
+    display: none;
+  }
+}
+
 @media print {
   :root,
   :root[data-theme="dark"] {
@@ -1003,6 +1026,7 @@ abbr {
   }
 
   .cube-art,
+  .scene-card,
   .utility-bar,
   .section-nav,
   .skip-link,
