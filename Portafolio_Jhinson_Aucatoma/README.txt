@@ -1,3 +1,2 @@
-Enlace al portafolio profesional:
-
-https://jhinsonaucatoma.github.io/portafolio-profesional-jhinsonaucatoma/
+Portafolio Profesional de Jhinson Aucatoma
+(https://jhinsonaucatoma.github.io/portafolio-profesional-jhinsonaucatoma/)
