@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hoja de vida y proyectos de desarrollo de software de Freddy Farinango.">
+  <meta name="theme-color" content="#090b16">
+  <title>Freddy Farinango | Portafolio de software</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Iconos Font Awesome Free 6.7.2 de Fonticons, Inc. https://fontawesome.com/
+       Licencia CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+       Los SVG originales se han agrupado como símbolos y heredan el color del texto. -->
+  <svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="fa-arrow-down" viewBox="0 0 384 512">
+      <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+    </symbol>
+    <symbol id="fa-arrow-left" viewBox="0 0 448 512">
+      <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/>
+    </symbol>
+    <symbol id="fa-arrow-right" viewBox="0 0 448 512">
+      <path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/>
+    </symbol>
+    <symbol id="fa-arrow-up" viewBox="0 0 384 512">
+      <path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2 160 448c0 17.7 14.3 32 32 32s32-14.3 32-32l0-306.7L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/>
+    </symbol>
+    <symbol id="fa-building" viewBox="0 0 384 512">
+      <path d="M48 0C21.5 0 0 21.5 0 48L0 464c0 26.5 21.5 48 48 48l96 0 0-80c0-26.5 21.5-48 48-48s48 21.5 48 48l0 80 96 0c26.5 0 48-21.5 48-48l0-416c0-26.5-21.5-48-48-48L48 0zM64 240c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zm112-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16zm80 16c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zM80 96l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16zm80 16c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zM272 96l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16z"/>
+    </symbol>
+    <symbol id="fa-code" viewBox="0 0 640 512">
+      <path d="M392.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm80.6 120.1c-12.5 12.5-12.5 32.8 0 45.3L562.7 256l-89.4 89.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l112-112c12.5-12.5 12.5-32.8 0-45.3l-112-112c-12.5-12.5-32.8-12.5-45.3 0zm-306.7 0c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3l112 112c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256l89.4-89.4c12.5-12.5 12.5-32.8 0-45.3z"/>
+    </symbol>
+    <symbol id="fa-code-branch" viewBox="0 0 448 512">
+      <path d="M80 104a24 24 0 1 0 0-48 24 24 0 1 0 0 48zm80-24c0 32.8-19.7 61-48 73.3l0 87.8c18.8-10.9 40.7-17.1 64-17.1l96 0c35.3 0 64-28.7 64-64l0-6.7C307.7 141 288 112.8 288 80c0-44.2 35.8-80 80-80s80 35.8 80 80c0 32.8-19.7 61-48 73.3l0 6.7c0 70.7-57.3 128-128 128l-96 0c-35.3 0-64 28.7-64 64l0 6.7c28.3 12.3 48 40.5 48 73.3c0 44.2-35.8 80-80 80s-80-35.8-80-80c0-32.8 19.7-61 48-73.3l0-6.7 0-198.7C19.7 141 0 112.8 0 80C0 35.8 35.8 0 80 0s80 35.8 80 80zm232 0a24 24 0 1 0 -48 0 24 24 0 1 0 48 0zM80 456a24 24 0 1 0 0-48 24 24 0 1 0 0 48z"/>
+    </symbol>
+    <symbol id="fa-database" viewBox="0 0 448 512">
+      <path d="M448 80l0 48c0 44.2-100.3 80-224 80S0 172.2 0 128L0 80C0 35.8 100.3 0 224 0S448 35.8 448 80zM393.2 214.7c20.8-7.4 39.9-16.9 54.8-28.6L448 288c0 44.2-100.3 80-224 80S0 332.2 0 288L0 186.1c14.9 11.8 34 21.2 54.8 28.6C99.7 230.7 159.5 240 224 240s124.3-9.3 169.2-25.3zM0 346.1c14.9 11.8 34 21.2 54.8 28.6C99.7 390.7 159.5 400 224 400s124.3-9.3 169.2-25.3c20.8-7.4 39.9-16.9 54.8-28.6l0 85.9c0 44.2-100.3 80-224 80S0 476.2 0 432l0-85.9z"/>
+    </symbol>
+    <symbol id="fa-desktop" viewBox="0 0 576 512">
+      <path d="M64 0C28.7 0 0 28.7 0 64L0 352c0 35.3 28.7 64 64 64l176 0-10.7 32L160 448c-17.7 0-32 14.3-32 32s14.3 32 32 32l256 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-69.3 0L336 416l176 0c35.3 0 64-28.7 64-64l0-288c0-35.3-28.7-64-64-64L64 0zM512 64l0 224L64 288 64 64l448 0z"/>
+    </symbol>
+    <symbol id="fa-display" viewBox="0 0 576 512">
+      <path d="M64 0C28.7 0 0 28.7 0 64L0 352c0 35.3 28.7 64 64 64l176 0-10.7 32L160 448c-17.7 0-32 14.3-32 32s14.3 32 32 32l256 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-69.3 0L336 416l176 0c35.3 0 64-28.7 64-64l0-288c0-35.3-28.7-64-64-64L64 0zM512 64l0 288L64 352 64 64l448 0z"/>
+    </symbol>
+    <symbol id="fa-envelope" viewBox="0 0 512 512">
+      <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
+    </symbol>
+    <symbol id="fa-graduation-cap" viewBox="0 0 640 512">
+      <path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9l0 28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5l0-24.6c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"/>
+    </symbol>
+    <symbol id="fa-id-card" viewBox="0 0 576 512">
+      <path d="M0 96l576 0c0-35.3-28.7-64-64-64L64 32C28.7 32 0 60.7 0 96zm0 32L0 416c0 35.3 28.7 64 64 64l448 0c35.3 0 64-28.7 64-64l0-288L0 128zM64 405.3c0-29.5 23.9-53.3 53.3-53.3l117.3 0c29.5 0 53.3 23.9 53.3 53.3c0 5.9-4.8 10.7-10.7 10.7L74.7 416c-5.9 0-10.7-4.8-10.7-10.7zM176 192a64 64 0 1 1 0 128 64 64 0 1 1 0-128zm176 16c0-8.8 7.2-16 16-16l128 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-128 0c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16l128 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-128 0c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16l128 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-128 0c-8.8 0-16-7.2-16-16z"/>
+    </symbol>
+    <symbol id="fa-image" viewBox="0 0 512 512">
+      <path d="M0 96C0 60.7 28.7 32 64 32l384 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96zM323.8 202.5c-4.5-6.6-11.9-10.5-19.8-10.5s-15.4 3.9-19.8 10.5l-87 127.6L170.7 297c-4.6-5.7-11.5-9-18.7-9s-14.2 3.3-18.7 9l-64 80c-5.8 7.2-6.9 17.1-2.9 25.4s12.4 13.6 21.6 13.6l96 0 32 0 208 0c8.9 0 17.1-4.9 21.2-12.8s3.6-17.4-1.4-24.7l-120-176zM112 192a48 48 0 1 0 0-96 48 48 0 1 0 0 96z"/>
+    </symbol>
+    <symbol id="fa-language" viewBox="0 0 640 512">
+      <path d="M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z"/>
+    </symbol>
+    <symbol id="fa-layer-group" viewBox="0 0 576 512">
+      <path d="M264.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 149.8C37.4 145.8 32 137.3 32 128s5.4-17.9 13.9-21.8L264.5 5.2zM476.9 209.6l53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 277.8C37.4 273.8 32 265.3 32 256s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0l152-70.2zm-152 198.2l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 405.8C37.4 401.8 32 393.3 32 384s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0z"/>
+    </symbol>
+    <symbol id="fa-location-dot" viewBox="0 0 384 512">
+      <path d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/>
+    </symbol>
+    <symbol id="fa-magnifying-glass" viewBox="0 0 512 512">
+      <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
+    </symbol>
+    <symbol id="fa-microchip" viewBox="0 0 512 512">
+      <path d="M176 24c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40c-35.3 0-64 28.7-64 64l-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0 0 56-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0 0 56-40 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l40 0c0 35.3 28.7 64 64 64l0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40 56 0 0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40 56 0 0 40c0 13.3 10.7 24 24 24s24-10.7 24-24l0-40c35.3 0 64-28.7 64-64l40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0 0-56 40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0 0-56 40 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-40 0c0-35.3-28.7-64-64-64l0-40c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40-56 0 0-40c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 40-56 0 0-40zM160 128l192 0c17.7 0 32 14.3 32 32l0 192c0 17.7-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32l0-192c0-17.7 14.3-32 32-32zm192 32l-192 0 0 192 192 0 0-192z"/>
+    </symbol>
+    <symbol id="fa-paper-plane" viewBox="0 0 512 512">
+      <path d="M498.1 5.6c10.1 7 15.4 19.1 13.5 31.2l-64 416c-1.5 9.7-7.4 18.2-16 23s-18.9 5.4-28 1.6L284 427.7l-68.5 74.1c-8.9 9.7-22.9 12.9-35.2 8.1S160 493.2 160 480l0-83.6c0-4 1.5-7.8 4.2-10.8L331.8 202.8c5.8-6.3 5.6-16-.4-22s-15.7-6.4-22-.7L106 360.8 17.7 316.6C7.1 311.3 .3 300.7 0 288.9s5.9-22.8 16.1-28.7l448-256c10.7-6.1 23.9-5.5 34 1.4z"/>
+    </symbol>
+    <symbol id="fa-server" viewBox="0 0 512 512">
+      <path d="M64 32C28.7 32 0 60.7 0 96l0 64c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 32zm280 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm48 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0zM64 288c-35.3 0-64 28.7-64 64l0 64c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 288zm280 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/>
+    </symbol>
+    <symbol id="fa-terminal" viewBox="0 0 576 512">
+      <path d="M9.4 86.6C-3.1 74.1-3.1 53.9 9.4 41.4s32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L178.7 256 9.4 86.6zM256 416l288 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-288 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/>
+    </symbol>
+    <symbol id="fa-toolbox" viewBox="0 0 512 512">
+      <path d="M176 88l0 40 160 0 0-40c0-4.4-3.6-8-8-8L184 80c-4.4 0-8 3.6-8 8zm-48 40l0-40c0-30.9 25.1-56 56-56l144 0c30.9 0 56 25.1 56 56l0 40 28.1 0c12.7 0 24.9 5.1 33.9 14.1l51.9 51.9c9 9 14.1 21.2 14.1 33.9l0 92.1-128 0 0-32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 32-128 0 0-32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 32L0 320l0-92.1c0-12.7 5.1-24.9 14.1-33.9l51.9-51.9c9-9 21.2-14.1 33.9-14.1l28.1 0zM0 416l0-64 128 0c0 17.7 14.3 32 32 32s32-14.3 32-32l128 0c0 17.7 14.3 32 32 32s32-14.3 32-32l128 0 0 64c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64z"/>
+    </symbol>
+    <symbol id="fa-user" viewBox="0 0 448 512">
+      <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512l388.6 0c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304l-91.4 0z"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <div class="layout site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Freddy Farinango, inicio">
+        <span class="brand__mark" aria-hidden="true">FF</span>
+        <span class="brand__name">Freddy Farinango</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="#proyectos">Proyectos</a></li>
+          <li><a class="site-nav__link" href="#habilidades">Habilidades</a></li>
+          <li><a class="site-nav__link" href="#perfil">Perfil</a></li>
+          <li><a class="button button--outline site-nav__contact" href="#contacto">Contacto <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-down"></use></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="nombre">
+      <div class="layout hero__inner">
+        <div class="hero__intro">
+          <p class="overline"><span class="overline__dot" aria-hidden="true"></span> Desarrollo de software</p>
+          <h1 class="hero__title" id="nombre">Freddy <span class="hero__surname">Farinango</span></h1>
+          <p class="hero__description">Desarrollo aplicaciones web y sistemas de gestión. También entreno modelos de visión por computador para resolver problemas concretos.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#proyectos">Ver proyectos <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-down"></use></svg></a>
+            <a class="button button--outline" href="#habilidades">Ver habilidades</a>
+          </div>
+          <p class="hero__location"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-location-dot"></use></svg> Quevedo, Ecuador</p>
+        </div>
+
+        <section class="carousel" aria-labelledby="destacados" aria-roledescription="carrusel" data-carousel>
+          <div class="carousel__header">
+            <h2 class="carousel__title" id="destacados"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-layer-group"></use></svg> Proyectos destacados</h2>
+            <span class="carousel__count" aria-hidden="true" data-carousel-count hidden></span>
+          </div>
+          <div id="diapositivas">
+            <div class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 3" data-slide>
+              <figure class="media-frame media-frame--wide media-frame--vision">
+                <!-- Quita el comentario del img, ajusta el src y describe tu imagen en alt. Proporción 16:9. -->
+                <!-- <img class="media-frame__image" src="imagenes/portada-uteq.webp" alt="Vista de la aplicación al reconocer un edificio de la UTEQ" width="1600" height="900" fetchpriority="high"> -->
+                <span class="media-frame__placeholder" aria-hidden="true">
+                  <span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-image"></use></svg></span>
+                  <span class="media-frame__hint">Imagen de portada</span>
+                  <span class="media-frame__ratio">16:9</span>
+                </span>
+              </figure>
+              <div class="carousel__caption">
+                <p class="carousel__category">Visión por computador</p>
+                <h3 class="carousel__project"><a href="#detector-uteq">Detector de edificios de la UTEQ <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-right"></use></svg></a></h3>
+              </div>
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" data-slide hidden>
+              <figure class="media-frame media-frame--wide media-frame--lab">
+                <!-- <img class="media-frame__image" src="imagenes/portada-laboratorios.webp" alt="Panel del sistema de control de laboratorios informáticos" width="1600" height="900" loading="lazy" decoding="async"> -->
+                <span class="media-frame__placeholder" aria-hidden="true">
+                  <span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-desktop"></use></svg></span>
+                  <span class="media-frame__hint">Imagen de portada</span>
+                  <span class="media-frame__ratio">16:9</span>
+                </span>
+              </figure>
+              <div class="carousel__caption">
+                <p class="carousel__category">Sistemas de gestión</p>
+                <h3 class="carousel__project"><a href="#laboratorios">Control de laboratorios informáticos <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-right"></use></svg></a></h3>
+              </div>
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" data-slide hidden>
+              <figure class="media-frame media-frame--wide media-frame--search">
+                <!-- <img class="media-frame__image" src="imagenes/portada-revistas.webp" alt="Interfaz de búsqueda de revistas científicas" width="1600" height="900" loading="lazy" decoding="async"> -->
+                <span class="media-frame__placeholder" aria-hidden="true">
+                  <span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-magnifying-glass"></use></svg></span>
+                  <span class="media-frame__hint">Imagen de portada</span>
+                  <span class="media-frame__ratio">16:9</span>
+                </span>
+              </figure>
+              <div class="carousel__caption">
+                <p class="carousel__category">Prácticas laborales</p>
+                <h3 class="carousel__project"><a href="#revistas">Buscador de revistas científicas <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-right"></use></svg></a></h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel__actions" data-carousel-controls hidden>
+            <button class="carousel__button" type="button" aria-label="Proyecto anterior" aria-controls="diapositivas" data-carousel-step="-1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-left"></use></svg></button>
+            <button class="carousel__button" type="button" aria-label="Proyecto siguiente" aria-controls="diapositivas" data-carousel-step="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-right"></use></svg></button>
+          </div>
+          <p class="visually-hidden" role="status" aria-atomic="true" data-carousel-status></p>
+        </section>
+      </div>
+    </section>
+
+    <section class="layout section" id="proyectos" aria-labelledby="titulo-proyectos">
+      <header class="section__heading">
+        <p class="overline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-code-branch"></use></svg> Desarrollo aplicado</p>
+        <h2 class="section__title" id="titulo-proyectos">Mis proyectos</h2>
+      </header>
+      <div class="project-grid">
+        <article class="project-card" id="detector-uteq">
+          <figure class="media-frame media-frame--card media-frame--vision">
+            <!-- <img class="media-frame__image" src="imagenes/detector-uteq.webp" alt="Captura del reconocimiento de edificios desde la cámara" width="1280" height="800" loading="lazy" decoding="async"> -->
+            <span class="media-frame__placeholder" aria-hidden="true"><span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-building"></use></svg></span></span>
+          </figure>
+          <div class="project-card__body">
+            <p class="project-card__category">Visión por computador</p>
+            <h3 class="project-card__title">Detector de edificios de la UTEQ</h3>
+            <p class="project-card__description">Entrené un modelo para reconocer edificios de la universidad con la cámara. Cuando el sistema identifica uno, una voz anuncia a qué facultad pertenece.</p>
+          </div>
+        </article>
+        <article class="project-card" id="laboratorios">
+          <figure class="media-frame media-frame--card media-frame--lab">
+            <!-- <img class="media-frame__image" src="imagenes/laboratorios.webp" alt="Pantalla de gestión de laboratorios informáticos" width="1280" height="800" loading="lazy" decoding="async"> -->
+            <span class="media-frame__placeholder" aria-hidden="true"><span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-desktop"></use></svg></span></span>
+          </figure>
+          <div class="project-card__body">
+            <p class="project-card__category">Sistemas de gestión</p>
+            <h3 class="project-card__title">Control de laboratorios informáticos</h3>
+            <p class="project-card__description">Desarrollé un sistema para gestionar y dar seguimiento al uso de los laboratorios informáticos.</p>
+          </div>
+        </article>
+        <article class="project-card" id="revistas">
+          <figure class="media-frame media-frame--card media-frame--search">
+            <!-- <img class="media-frame__image" src="imagenes/revistas.webp" alt="Pantalla de resultados del buscador de revistas científicas" width="1280" height="800" loading="lazy" decoding="async"> -->
+            <span class="media-frame__placeholder" aria-hidden="true"><span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-magnifying-glass"></use></svg></span></span>
+          </figure>
+          <div class="project-card__body">
+            <p class="project-card__category">Prácticas laborales</p>
+            <h3 class="project-card__title">Buscador de revistas científicas</h3>
+            <p class="project-card__description">Durante mis prácticas laborales, desarrollé un sistema para facilitar la búsqueda de revistas científicas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="habilidades" aria-labelledby="titulo-habilidades">
+      <div class="layout">
+        <header class="section__heading">
+          <p class="overline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-terminal"></use></svg> Lenguajes y herramientas</p>
+          <h2 class="section__title" id="titulo-habilidades">Habilidades técnicas</h2>
+        </header>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-code"></use></svg></span>
+            <h3 class="skill-card__title">Programación</h3>
+            <ul class="skill-card__list" role="list"><li>Java</li><li>Python</li><li>C#</li></ul>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-database"></use></svg></span>
+            <h3 class="skill-card__title">Bases de datos</h3>
+            <ul class="skill-card__list" role="list"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQL Server</li></ul>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-display"></use></svg></span>
+            <h3 class="skill-card__title">Frontend</h3>
+            <ul class="skill-card__list" role="list"><li>Vue</li><li>Vite</li><li>Angular</li><li>React</li></ul>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-server"></use></svg></span>
+            <h3 class="skill-card__title">Backend</h3>
+            <ul class="skill-card__list" role="list"><li>Spring Boot</li></ul>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-toolbox"></use></svg></span>
+            <h3 class="skill-card__title">Herramientas</h3>
+            <ul class="skill-card__list" role="list"><li>Docker</li><li>Viber</li></ul>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-microchip"></use></svg></span>
+            <h3 class="skill-card__title">Visión por computador</h3>
+            <ul class="skill-card__list" role="list"><li>Entrenamiento de modelos</li><li>Detección con cámara</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="layout section" id="perfil" aria-labelledby="titulo-perfil">
+      <header class="section__heading">
+        <p class="overline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-id-card"></use></svg> Hoja de vida</p>
+        <h2 class="section__title" id="titulo-perfil">Mi perfil</h2>
+      </header>
+      <div class="profile">
+        <article class="profile__intro" aria-labelledby="nombre-completo">
+          <figure class="media-frame media-frame--portrait media-frame--vision">
+            <!-- <img class="media-frame__image" src="imagenes/freddy-farinango.webp" alt="Retrato de Freddy Farinango" width="800" height="1000" loading="lazy" decoding="async"> -->
+            <span class="media-frame__placeholder" aria-hidden="true">
+              <span class="media-frame__mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-user"></use></svg></span>
+              <span class="media-frame__hint">Retrato</span>
+            </span>
+          </figure>
+          <div class="profile__details">
+            <h3 class="profile__name" id="nombre-completo">Freddy Vladimir Farinango Guandinango</h3>
+            <p class="profile__summary">Vivo en Quevedo y trabajo con lenguajes, bases de datos y herramientas web para desarrollar software. Mis proyectos incluyen sistemas de gestión y un detector de edificios con avisos de voz.</p>
+          </div>
+        </article>
+        <div class="profile__facts">
+          <section class="fact" aria-labelledby="formacion">
+            <h3 class="fact__title" id="formacion"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-graduation-cap"></use></svg> Formación</h3>
+            <p class="fact__value">Bachiller en Ciencias <span class="fact__detail"><time datetime="2020-07-22">Julio de 2020</time></span></p>
+          </section>
+          <section class="fact" aria-labelledby="idiomas">
+            <h3 class="fact__title" id="idiomas"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-language"></use></svg> Idiomas</h3>
+            <p class="fact__value">Quichua <span class="fact__detail">Conversación 100%, lectura 90% y escritura 90%.</span></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="layout contact" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contact__inner">
+        <div>
+          <p class="overline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-envelope"></use></svg> Correo institucional</p>
+          <h2 class="contact__title" id="titulo-contacto">Hablemos</h2>
+        </div>
+        <a class="button button--primary contact__link" href="mailto:ffarinangog2@uteq.edu.ec">ffarinangog2@uteq.edu.ec <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-paper-plane"></use></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout site-footer__inner">
+      <p>© <time datetime="2026" data-current-year>2026</time> Freddy Farinango</p>
+      <a class="site-footer__link" href="#inicio">Volver al inicio <svg class="icon" aria-hidden="true" focusable="false"><use href="#fa-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
