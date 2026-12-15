@@ -6,13 +6,15 @@ Sitio estático bilingüe para presentar el perfil, la formación, los proyectos
 
 - Inspiración visual en un perfil de GitHub: navegación por secciones, tarjetas y etiquetas técnicas.
 - Ilustración SVG original de cubos de colores, solo decorativa.
+- Fondo cósmico SVG decorativo para toda la página: la variante estática se muestra inicialmente y el botón accesible permite activar o pausar la animación. Los archivos portrait encuadran la escena en pantallas verticales. Las estrellas, constelaciones, cubos y partículas se generan en el SVG con la semilla fija `0x5eedc0de`.
+- Foto de perfil en WebP de 400 y 800 píxeles, recortada y exportada sin metadatos.
 - HTML5, CSS3 y JavaScript vanilla; sin frameworks, dependencias de ejecución ni paso de compilación.
 - Tema claro/oscuro, diseño responsive, opciones de impresión y correo ensamblado con JavaScript con alternativa accesible `<noscript>`.
 - Consideraciones de accesibilidad alineadas con WCAG 2.2 AA.
 
 ## Estructura
 
-```text
+```tex
 portafolio_profesional_ivanVillamarin/
 ├── index.html
 ├── en/
@@ -23,7 +25,12 @@ portafolio_profesional_ivanVillamarin/
 │   └── main.js
 ├── assets/
 │   ├── cube-art.svg
-│   ├── cosmic-scene.svg
+│   ├── cosmic-bg.svg
+│   ├── cosmic-bg-static.svg
+│   ├── cosmic-bg-portrait.svg
+│   ├── cosmic-bg-static-portrait.svg
+  |-- avatar-400.webp
+│   ├── avatar-800.webp
 │   ├── favicon.svg
 │   ├── og-card.png
 │   └── og-card.svg
@@ -43,7 +50,7 @@ La página en inglés está en `en/index.html`.
 
 ## Despliegue en Netlify
 
-### Despliegue continuo desde Git
+### Despliegue continuo desde Gi
 
 1. En [Netlify](https://app.netlify.com/), selecciona **Add new site** > **Import from Git** y elige el repositorio.
 2. Para importar un repositorio de GitHub, Netlify necesita autorización de administrador para acceder/configurar el repositorio. Si no eres propietario o administrador, crea un fork bajo una cuenta u organización que controles y despliega ese fork.
@@ -74,6 +81,8 @@ A bilingual static portfolio presenting Iván Andrés Villamarín's profile, edu
 
 - GitHub profile-inspired layout with section navigation, cards, and technical tags.
 - Original decorative SVG cube illustration.
+- Decorative cosmic SVG background across the page. The static variant is the default; an accessible button lets visitors activate or pause animation. Portrait variants keep the scene framed on tall screens. Stars, constellations, cubes, and particles are generated in the SVG with the fixed seed `0x5eedc0de`.
+- Profile photo in 400 and 800 pixel WebP variants, cropped and exported without metadata.
 - HTML5, CSS3, and vanilla JavaScript; no frameworks, runtime dependencies, or build step.
 - Light/dark theme, responsive layout, print styles, and JavaScript-assembled email links with an accessible `<noscript>` fallback.
 - Accessibility considerations aligned with WCAG 2.2 AA.
@@ -84,7 +93,7 @@ Open `index.html` in a browser or run `npx serve .` from this folder. The Englis
 
 ### Deploy to Netlify
 
-#### Continuous deployment from Git
+#### Continuous deployment from Gi
 
 1. In [Netlify](https://app.netlify.com/), choose **Add new site** > **Import from Git** and select the repository.
 2. Importing a GitHub repository requires administrator authorization to access/configure it. If you do not own or administer the repository, create a fork under an account or organization you control and deploy that fork.
