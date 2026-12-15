@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-bg-motion="off">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,6 +41,7 @@
             <button class="button button-quiet" type="button" data-theme-toggle aria-pressed="false" hidden>
               <span data-theme-label>Cambiar tema</span>
             </button>
+             <button class="button button-quiet" type="button" data-bg-motion-toggle aria-pressed="false" hidden>Reanudar fondo animado</button>
             <button class="button button-quiet" type="button" data-print hidden>Imprimir / Descargar PDF</button>
           </div>
         </div>
@@ -48,7 +49,7 @@
         <div class="profile-hero">
           <img class="cube-art" src="assets/cube-art.svg" width="660" height="390" alt="">
           <div class="profile-intro">
-            <div class="avatar" aria-hidden="true">IV</div>
+            <img class="avatar" src="assets/avatar-400.webp" srcset="assets/avatar-400.webp 400w, assets/avatar-800.webp 800w" sizes="(max-width: 42rem) 56px, 80px" width="80" height="80" fetchpriority="high" decoding="async" alt="Foto de perfil de Iván Andrés Villamarín">
             <div class="profile-copy">
               <p class="eyebrow">Portafolio profesional</p>
               <h1>Iván Andrés Villamarín</h1>
@@ -96,9 +97,6 @@
               </div>
             </div>
           </article>
-          <figure class="scene-card" aria-hidden="true">
-            <img src="assets/cosmic-scene.svg" width="1200" height="675" alt="" loading="lazy" decoding="async">
-          </figure>
         </section>
 
         <section id="experiencia" class="content-section" aria-labelledby="experience-heading">
