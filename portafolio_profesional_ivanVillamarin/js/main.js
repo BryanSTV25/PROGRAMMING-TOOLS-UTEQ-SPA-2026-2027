@@ -59,6 +59,37 @@
     });
   }
 
+  const motionToggle = document.querySelector("[data-bg-motion-toggle]");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const readStoredMotion = () => {
+    try { return window.localStorage.getItem("portfolio-bg-motion"); } catch { return null; }
+  };
+  const storeMotion = (value) => {
+    try { window.localStorage.setItem("portfolio-bg-motion", value); } catch { /* Current-page choice still works without storage. */ }
+  };
+  const storedMotion = readStoredMotion();
+  // No performance trace is available yet, so animation stays opt-in by default.
+  let motionOn = !reducedMotion.matches && storedMotion === "on";
+  const updateMotionControl = () => {
+    root.dataset.bgMotion = motionOn ? "on" : "off";
+    if (!motionToggle) return;
+    motionToggle.setAttribute("aria-pressed", String(motionOn));
+    motionToggle.textContent = root.lang === "en"
+      ? (motionOn ? "Pause animated background" : "Resume animated background")
+      : (motionOn ? "Pausar fondo animado" : "Reanudar fondo animado");
+  };
+  if (motionToggle) {
+    updateMotionControl();
+    motionToggle.hidden = false;
+    motionToggle.addEventListener("click", () => {
+      motionOn = !motionOn;
+      storeMotion(motionOn ? "on" : "off");
+      updateMotionControl();
+    });
+  } else {
+    root.dataset.bgMotion = "off";
+  }
+
   document.querySelectorAll("[data-email-link]").forEach((link) => {
     const address = `${link.dataset.user}@${link.dataset.domain}`;
     link.href = `mailto:${address}`;
