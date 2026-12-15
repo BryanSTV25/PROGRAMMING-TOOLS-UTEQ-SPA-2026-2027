@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="CHESSALL">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14213d"/><stop offset="1" stop-color="#000000"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#fca311" stroke-opacity=".12"/></pattern></defs>
+<rect width="800" height="600" fill="url(#g)"/><rect width="800" height="600" fill="url(#p)"/>
+<circle cx="400" cy="245" r="112" fill="#fca311" fill-opacity=".08" stroke="#fca311" stroke-opacity=".55" stroke-width="2"/>
+<path d="M355 245l30 30 65-75" fill="none" stroke="#fca311" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="430" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">CHESSALL</text>
+<text x="400" y="472" text-anchor="middle" fill="#e5e5e5" font-family="Arial,sans-serif" font-size="18">Aplicación educativa · 1:1</text>
+<text x="400" y="545" text-anchor="middle" fill="#fca311" font-family="Arial,sans-serif" font-size="13">IMAGEN DE MUESTRA · REEMPLAZAR</text></svg>

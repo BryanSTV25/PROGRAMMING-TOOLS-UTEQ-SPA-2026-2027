@@ -1,0 +1,31 @@
+PORTAFOLIO — LUIS NÚÑEZ
+========================
+Archivos:
+- index.html: estructura y contenido
+- styles.css: estilos con metodología BEM
+- script.js: menú móvil y año dinámico
+- assets/: SVG temporales para que el sitio se vea al abrirlo
+
+INICIO
+Abre index.html en un navegador moderno. Para publicarlo, sube la carpeta completa
+manteniendo la estructura. Font Awesome 6 y las fuentes Inter/Space Grotesk usan CDN,
+por lo que esas dos mejoras necesitan conexión. El sitio mantiene tipografía de sistema
+como alternativa.
+
+IMÁGENES Y PROPORCIONES
+- Hero: assets/Retrato.png — contenedor 4:3 (800x600). Fotografía profesional adaptada con object-fit.
+- SGASCHOOL: assets/sgaschool-16x9.svg — 16:9 (960x540). Captura del sistema.
+- ADUTEQ: assets/aduteq-4x3.svg — 4:3 (800x600). Captura del sistema.
+- CHESSALL: assets/chessall-1x1.svg — 1:1 (700x700). Captura de la aplicación.
+- Banner o cabecera panorámica: 21:9 (por ejemplo 1680x720).
+- Video vertical / reel / demo móvil: 9:16 (por ejemplo 1080x1920).
+Las clases CSS .ratio-21-9, .ratio-16-9, .ratio-4-3, .ratio-1-1 y .ratio-9-16
+permiten mantener cada relación. En imágenes, usa object-fit:cover; para vídeo,
+usa <video controls playsinline preload="metadata"> y object-fit:contain.
+
+SEO Y ACCESIBILIDAD
+Incluye title, description, keywords, Open Graph, encabezados jerárquicos, landmarks,
+alt descriptivo, enlace para saltar al contenido, foco visible, contraste y soporte
+prefers-reduced-motion. La etiqueta <area> no es una etiqueta SEO: solo funciona dentro
+de <map> asociada a un mapa de imagen; se deja un ejemplo mínimo en el HTML.
+Actualiza los enlaces de LinkedIn y GitHub con las URLs reales antes de publicar.
