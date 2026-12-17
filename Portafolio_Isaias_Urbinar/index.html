@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isaías Urbina | Desarrollador de Software</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Portafolio de Isaías Urbina, estudiante de Ingeniería de Software en la UTEQ. Desarrollo con Java, Spring Boot, NestJS, PostgreSQL y Docker.">
+  <meta name="keywords" content="desarrollador de software, Ingeniería de Software, UTEQ, Quevedo, Ecuador, Java, Spring Boot, NestJS, PostgreSQL, Docker, portafolio">
+  <meta name="author" content="Isaías Urbina">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0B1220">
+  <link rel="canonical" href="https://www.tudominio.com/">
+
+  <!-- Open Graph (Facebook y LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:site_name" content="Isaías Urbina">
+  <meta property="og:title" content="Isaías Urbina | Desarrollador de Software">
+  <meta property="og:description" content="Estudiante de Ingeniería de Software. Java, Spring Boot, NestJS, PostgreSQL y Docker.">
+  <meta property="og:url" content="https://www.tudominio.com/">
+  <meta property="og:image" content="https://www.tudominio.com/img/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portada del portafolio de Isaías Urbina">
+  <meta property="article:author" content="https://www.linkedin.com/in/tu-usuario">
+  <meta property="fb:app_id" content="TU_FACEBOOK_APP_ID">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Isaías Urbina | Desarrollador de Software">
+  <meta name="twitter:description" content="Portafolio de desarrollo de software.">
+  <meta name="twitter:image" content="https://www.tudominio.com/img/og-1200x630.jpg">
+
+  <!-- Datos estructurados (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Isaías Abraham Urbina Romero",
+    "jobTitle": "Estudiante de Ingeniería de Software",
+    "email": "mailto:isaias04ur@gmail.com",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Universidad Técnica Estatal de Quevedo" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Quevedo", "addressRegion": "Los Ríos", "addressCountry": "EC" },
+    "knowsAbout": ["Java", "Spring Boot", "NestJS", "PostgreSQL", "Docker"],
+    "sameAs": ["https://www.linkedin.com/in/tu-usuario", "https://www.facebook.com/tu-usuario", "https://github.com/tu-usuario"]
+  }
+  </script>
+
+  <!-- Tipografía: Atkinson Hyperlegible (diseñada para baja visión) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ENCABEZADO -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a class="header__brand" href="#inicio" aria-label="Isaías Urbina, ir al inicio">
+        <i class="fa-solid fa-code" aria-hidden="true"></i> Isaías Urbina
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i> Menú
+        </button>
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+          <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav__link" href="#trayectoria">Trayectoria</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" role="main">
+
+    <!-- HERO + SLIDER 21:9 -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero__eyebrow"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Ingeniería de Software · UTEQ</p>
+        <h1 class="hero__title" id="hero-title">Construyo software <span>sólido, seguro y escalable</span></h1>
+        <p class="hero__text">Soy Isaías Urbina, estudiante de Ingeniería de Software y pasante de desarrollo. Diseño APIs, bases de datos y sistemas distribuidos con enfoque en calidad y buenas prácticas.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#proyectos"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contactar</a>
+        </div>
+
+        <div class="slider" role="region" aria-roledescription="carrusel" aria-label="Destacados del portafolio">
+          <div class="slider__viewport">
+            <div class="slider__track" aria-live="polite">
+              <figure class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 3" style="margin:0">
+                <div class="media media--21x9">
+                  <!-- Reemplaza el placeholder por: <img class="media__img" src="img/slide-1.jpg" alt="Descripción" width="1680" height="720" loading="eager"> -->
+                  <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 21:9 · 1680×720 px</span></div>
+                </div>
+                <figcaption class="slider__caption">Plataforma CIDU · Gestión de congresos</figcaption>
+              </figure>
+              <figure class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" style="margin:0">
+                <div class="media media--21x9">
+                  <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 21:9 · 1680×720 px</span></div>
+                </div>
+                <figcaption class="slider__caption">Microservicios con NestJS y Docker</figcaption>
+              </figure>
+              <figure class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" style="margin:0">
+                <div class="media media--21x9">
+                  <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 21:9 · 1680×720 px</span></div>
+                </div>
+                <figcaption class="slider__caption">Inteligencia de negocios y ETL</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn" type="button" data-slider="prev" aria-label="Diapositiva anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <div class="slider__dots" role="group" aria-label="Seleccionar diapositiva"></div>
+            <button class="slider__btn" type="button" data-slider="next" aria-label="Diapositiva siguiente"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ (4:3) -->
+    <section class="section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container grid grid--2">
+        <div class="media media--4x3" role="img" aria-label="Fotografía de Isaías Urbina">
+          <!-- <img class="media__img" src="img/perfil.jpg" alt="Isaías Urbina" width="800" height="600" loading="lazy"> -->
+          <div class="media__placeholder"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Foto 4:3 · 800×600 px</span></div>
+        </div>
+        <div>
+          <h2 class="section__title" id="about-title">Sobre mí</h2>
+          <p>Estudiante de séptimo semestre de Ingeniería de Software en la Universidad Técnica Estatal de Quevedo. Actualmente realizo prácticas de desarrollo en una plataforma de gestión de congresos.</p>
+          <p>Me interesa el mantenimiento de software, las aplicaciones distribuidas, la inteligencia de negocios y la calidad del software.</p>
+          <ul class="tag-list" aria-label="Áreas de interés">
+            <li class="tag tag--accent">Mantenimiento de Software</li>
+            <li class="tag tag--accent">Aplicaciones Distribuidas</li>
+            <li class="tag tag--accent">Business Intelligence</li>
+            <li class="tag tag--accent">Calidad de Software</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section" id="habilidades" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section__title" id="skills-title">Habilidades</h2>
+        <p class="section__lead">Tecnologías con las que desarrollo y despliego soluciones.</p>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon"><i class="fa-brands fa-java" aria-hidden="true"></i></div>
+            <h3 class="card__title">Backend</h3>
+            <p class="card__text">Java, Spring Boot, NestJS y CodeIgniter para APIs y servicios web.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+            <h3 class="card__title">Datos</h3>
+            <p class="card__text">PostgreSQL, modelado relacional, ETL y análisis con R.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><i class="fa-brands fa-docker" aria-hidden="true"></i></div>
+            <h3 class="card__title">DevOps</h3>
+            <p class="card__text">Contenerización con Docker y control de versiones con Git.</p>
+          </article>
+        </div>
+        <div style="margin-top:2rem" role="list" aria-label="Nivel de dominio">
+          <div class="progress" role="listitem"><div class="progress__label"><span>Java / Spring Boot</span><span>85%</span></div><div class="progress__bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Java y Spring Boot"><div class="progress__fill" style="width:85%"></div></div></div>
+          <div class="progress" role="listitem"><div class="progress__label"><span>PostgreSQL</span><span>80%</span></div><div class="progress__bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="PostgreSQL"><div class="progress__fill" style="width:80%"></div></div></div>
+          <div class="progress" role="listitem"><div class="progress__label"><span>NestJS / Docker</span><span>75%</span></div><div class="progress__bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="NestJS y Docker"><div class="progress__fill" style="width:75%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS (4:3) -->
+    <section class="section" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section__title" id="projects-title">Proyectos</h2>
+        <p class="section__lead">Trabajos académicos y profesionales destacados.</p>
+        <div class="grid grid--3">
+          <article class="card card--project">
+            <div class="media media--4x3" role="img" aria-label="Captura del proyecto CIDU">
+              <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 4:3</span></div>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CIDU</h3>
+              <p class="card__text">Sistema de gestión de congresos.</p>
+              <ul class="tag-list"><li class="tag">CodeIgniter</li><li class="tag">PostgreSQL</li></ul>
+            </div>
+          </article>
+          <article class="card card--project">
+            <div class="media media--4x3" role="img" aria-label="Captura del servicio de autenticación">
+              <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 4:3</span></div>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Servicio de autenticación</h3>
+              <p class="card__text">Contenerización de un auth-service.</p>
+              <ul class="tag-list"><li class="tag">NestJS</li><li class="tag">Docker</li></ul>
+            </div>
+          </article>
+          <article class="card card--project">
+            <div class="media media--4x3" role="img" aria-label="Captura del proyecto DulceCaña">
+              <div class="media__placeholder"><i class="fa-regular fa-image" aria-hidden="true"></i><span>Imagen 4:3</span></div>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">DulceCaña BI</h3>
+              <p class="card__text">ETL, API y requerimientos de BI.</p>
+              <ul class="tag-list"><li class="tag">Spring Boot</li><li class="tag">ETL</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA + VIDEO 9:16 -->
+    <section class="section" id="trayectoria" aria-labelledby="path-title">
+      <div class="container grid grid--2">
+        <div>
+          <h2 class="section__title" id="path-title">Trayectoria</h2>
+          <ol class="timeline">
+            <li class="timeline__item"><span class="timeline__date">Actualidad</span><h3 class="timeline__title">Pasante de desarrollo · CIDU</h3><p class="card__text">Depuración y mejora de una plataforma de gestión de congresos.</p></li>
+            <li class="timeline__item"><span class="timeline__date">En curso</span><h3 class="timeline__title">Ingeniería de Software · UTEQ</h3><p class="card__text">Séptimo semestre, Quevedo, Ecuador.</p></li>
+            <li class="timeline__item"><span class="timeline__date">2022</span><h3 class="timeline__title">Bachiller en Aplicaciones Informáticas</h3><p class="card__text">Título de bachillerato técnico.</p></li>
+          </ol>
+        </div>
+        <div class="video">
+          <div class="media media--9x16" role="region" aria-label="Video vertical de TikTok">
+            <!-- Pega aquí el <blockquote class="tiktok-embed"> o un <iframe> con loading="lazy" y title descriptivo -->
+            <div class="media__placeholder"><i class="fa-brands fa-tiktok" aria-hidden="true"></i><span>Video 9:16 · 1080×1920 px</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section__title" id="contact-title">Contacto</h2>
+        <p class="section__lead">¿Tienes un proyecto o una oportunidad? Escríbeme.</p>
+        <ul class="contact__list">
+          <li><a class="contact__link" href="mailto:isaias04ur@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> isaias04ur@gmail.com</a></li>
+          <li><a class="contact__link" href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn <span class="u-sr-only">(se abre en una pestaña nueva)</span></a></li>
+          <li><a class="contact__link" href="#inicio"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Quevedo, Los Ríos, Ecuador</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> Isaías Urbina. Todos los derechos reservados.</p>
+      <ul class="footer__social" aria-label="Redes sociales">
+        <li><a class="footer__social-link" href="https://www.facebook.com/tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+        <li><a class="footer__social-link" href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+        <li><a class="footer__social-link" href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+        <li><a class="footer__social-link" href="https://www.tiktok.com/@tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
