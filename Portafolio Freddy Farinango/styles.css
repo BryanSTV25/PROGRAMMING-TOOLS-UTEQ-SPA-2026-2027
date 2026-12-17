@@ -247,7 +247,7 @@ button { font: inherit; }
 .carousel__title { font-size: .95rem; font-weight: 700; }
 .carousel__title .icon { margin-inline-end: .35rem; color: var(--accent); }
 
-.carousel__count, .media-frame__ratio {
+.carousel__count {
   color: var(--subtle);
   font: 550 .75rem / 1.4 var(--font-mono);
   white-space: nowrap;
@@ -301,74 +301,34 @@ button { font: inherit; }
 
 .media-frame {
   position: relative;
-  display: grid;
-  overflow: hidden;
   min-inline-size: 0;
-  isolation: isolate;
-  border: 1px solid var(--line);
+  overflow: hidden;
   background: var(--panel-dark);
 }
 
 .media-frame--wide { aspect-ratio: 16 / 9; border-radius: .75rem; }
-.media-frame--card { aspect-ratio: 16 / 10; border-width: 0 0 1px; }
+.media-frame--card { aspect-ratio: 16 / 10; border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; }
 .media-frame--portrait { aspect-ratio: 4 / 5; border-radius: .8rem; }
-.media-frame--vision { --frame-color: #d8cbff; --frame-glow: #453767; }
-.media-frame--lab { --frame-color: #8deadd; --frame-glow: #1b504d; }
-.media-frame--search { --frame-color: #b5ceff; --frame-glow: #304b79; }
+.media-frame--vision { --frame-color: #d8cbff; }
+.media-frame--lab { --frame-color: #8deadd; }
+.media-frame--search { --frame-color: #b5ceff; }
 
-.media-frame__image, .media-frame__placeholder { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
-.media-frame__image { object-fit: cover; }
-.media-frame__image + .media-frame__placeholder { display: none; }
-
-.media-frame__placeholder {
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: .55rem;
-  background:
-    linear-gradient(90deg, rgb(225 224 255 / .08) 1px, transparent 1px) center / 1.55rem 1.55rem,
-    linear-gradient(0deg, rgb(225 224 255 / .08) 1px, transparent 1px) center / 1.55rem 1.55rem,
-    radial-gradient(ellipse at 50% 51%, var(--frame-glow), #101525 78%);
-  color: var(--frame-color);
+.media-frame__image {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
 }
 
-.media-frame__placeholder::before {
+.media-frame::after {
   content: "";
   position: absolute;
-  inset: .9rem;
-  border: 1px dashed rgb(231 229 255 / .29);
-  border-radius: .34rem;
+  inset: 0;
+  border: 1px solid var(--frame-color);
+  border-radius: inherit;
+  opacity: .78;
   pointer-events: none;
-}
-
-.media-frame__mark {
-  display: grid;
-  place-items: center;
-  inline-size: clamp(2.7rem, 5vw, 4.4rem);
-  block-size: clamp(2.7rem, 5vw, 4.4rem);
-  border-radius: 26%;
-  border: 1px solid currentColor;
-  background: #14192d;
-  box-shadow: 0 0 0 .32rem rgb(228 228 255 / .1);
-  font-size: clamp(1.12rem, 2.3vw, 1.82rem);
-}
-
-.media-frame__hint {
-  padding: .08rem .32rem;
-  border-radius: .25rem;
-  background: #14192d;
-  color: var(--text);
-  font-size: .8rem;
-  line-height: 1.45;
-}
-
-.media-frame__ratio {
-  position: absolute;
-  inset: auto 1.25rem 1.15rem auto;
-  padding: .12rem .32rem;
-  border-radius: .28rem;
-  background: #14192d;
-  color: var(--text);
 }
 
 .section { padding-block: clamp(3.35rem, 6.15vw, 5.7rem); }
@@ -470,7 +430,6 @@ button { font: inherit; }
 .fact__title { color: var(--accent); font-size: .94rem; }
 .fact__title .icon { margin-inline-end: .38rem; }
 .fact__value { font-weight: 700; }
-.fact__detail { display: block; color: var(--muted); font-size: .91rem; font-weight: 450; }
 
 .contact { margin-block-end: clamp(3rem, 5.5vw, 4.7rem); }
 
@@ -509,6 +468,11 @@ button { font: inherit; }
     transition: color .16s ease-out, background-color .16s ease-out, border-color .16s ease-out;
   }
 
+  @media (hover: hover) {
+    .media-frame__image { transition: transform .35s ease-out; }
+    .media-frame:hover .media-frame__image { transform: scale(1.035); }
+  }
+
   @keyframes emerge {
     from { opacity: .78; transform: translateY(.35rem); }
     to { opacity: 1; transform: translateY(0); }
@@ -536,8 +500,6 @@ button { font: inherit; }
   .project-grid, .profile__facts { grid-template-columns: minmax(0, 1fr); }
   .profile__intro { grid-template-columns: minmax(0, 1fr); }
   .profile__intro .media-frame { inline-size: min(100%, 9rem); }
-  .media-frame__placeholder::before { inset: .55rem; }
-  .media-frame__ratio { inset-inline-end: .82rem; inset-block-end: .75rem; }
 }
 
 @media (max-width: 22rem) {
@@ -550,6 +512,6 @@ button { font: inherit; }
 }
 
 @media (forced-colors: active) {
-  .button, .carousel__button, .brand__mark, .media-frame__mark { border: 1px solid ButtonText; }
+  .button, .carousel__button, .brand__mark { border: 1px solid ButtonText; }
   :focus-visible { outline-color: Highlight; }
 }
