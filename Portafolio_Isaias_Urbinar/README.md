@@ -4,7 +4,7 @@ Portafolio personal de Isaías Urbina, estudiante de Ingeniería de Software en 
 
 ## Enlace del sitio
 
-🔗 **https://isaiasurb.github.io/portafolio-profesional-IsaiasUrbina/**
+🔗 **https://isaiasurb.github.io/PROGRAMMING-TOOLS-UTEQ-SPA-2026-2027/Portafolio_Isaias_Urbinar/**
 
 Repositorio original: https://github.com/IsaiasUrb/portafolio-profesional-IsaiasUrbina
 
